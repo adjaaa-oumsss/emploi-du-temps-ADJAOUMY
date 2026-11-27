@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emploi du temps - DIC1 GIT</title>
+
+  <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container-xxl py-4 py-md-5">
+
+    <!-- En-tête -->
+    <header class="bloc p-4 p-md-5 mb-4 text-center">
+      <div class="row justify-content-center">
+        <div class="col-12">
+          <p class="ecole text-uppercase mb-1">École Polytechnique de Thiès</p>
+          <h1 class="titre mb-1">Emploi du temps</h1>
+          <p class="mb-4">Génie Informatique et Télécommunications</p>
+        </div>
+      </div>
+
+      <div class="row g-2 justify-content-center mb-3">
+        <div class="col-12 col-sm-auto">
+          <div class="info"><span>Étudiante</span><strong>Adja bint Magatte</strong></div>
+        </div>
+        <div class="col-6 col-sm-auto">
+          <div class="info"><span>Niveau</span><strong>DIC1</strong></div>
+        </div>
+        <div class="col-6 col-sm-auto">
+          <div class="info"><span>Année</span><strong>2026-2027</strong></div>
+        </div>
+        <div class="col-12 col-sm-auto">
+          <div class="info"><span>Semaine</span><strong>16 – 21 nov. 2026</strong></div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center legende small fw-bold">
+        <div class="col-auto"><i style="background: var(--rose-fonce)"></i>Cours</div>
+        <div class="col-auto"><i style="border: 2px dashed var(--rose)"></i>Autre</div>
+        <div class="col-auto"><i style="background: #e3c364"></i>Évaluation</div>
+      </div>
+    </header>
+
+    <!-- Semaine -->
+    <section class="bloc p-3 p-md-4">
+      <div class="row g-3">
+
+        <!-- Lundi -->
+        <div class="col-12 col-md-6 col-lg-4 col-xl-2">
+          <div class="jour h-100">
+            <div class="text-center mb-3">
+              <div class="date d-flex align-items-center justify-content-center mx-auto mb-1">16</div>
+              <div class="nom-jour text-uppercase">Lundi</div>
+            </div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-translate"></i></div>
+                <span class="badge rounded-pill heure">08h – 12h</span>
+              </div>
+              <h6>Techniques de communication en Anglais 1</h6>
+              <div><i class="bi bi-person me-1"></i>Amadou Gallo FALL</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+            <div class="pause text-center my-2">Pause</div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-diagram-3"></i></div>
+                <span class="badge rounded-pill heure">15h – 19h</span>
+              </div>
+              <h6>ACSI 2 (UML &amp; Design Patterns)</h6>
+              <div><i class="bi bi-person me-1"></i>Abdoulaye GUISSE</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mardi -->
+        <div class="col-12 col-md-6 col-lg-4 col-xl-2">
+          <div class="jour h-100">
+            <div class="text-center mb-3">
+              <div class="date d-flex align-items-center justify-content-center mx-auto mb-1">17</div>
+              <div class="nom-jour text-uppercase">Mardi</div>
+            </div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-graph-up-arrow"></i></div>
+                <span class="badge rounded-pill heure">08h – 12h</span>
+              </div>
+              <h6>Recherche opérationnelle</h6>
+              <div><i class="bi bi-person me-1"></i>Ahmed Mouhamadou WADE</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+            <div class="pause text-center my-2">Pause</div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-chat-quote"></i></div>
+                <span class="badge rounded-pill heure">15h – 19h</span>
+              </div>
+              <h6>Techniques de communication en Français</h6>
+              <div><i class="bi bi-person me-1"></i>Ousmane SANOKHO</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mercredi -->
+        <div class="col-12 col-md-6 col-lg-4 col-xl-2">
+          <div class="jour h-100">
+            <div class="text-center mb-3">
+              <div class="date d-flex align-items-center justify-content-center mx-auto mb-1">18</div>
+              <div class="nom-jour text-uppercase">Mercredi</div>
+            </div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-database"></i></div>
+                <span class="badge rounded-pill heure">08h – 12h</span>
+              </div>
+              <h6>Fondamentaux BD (Bases + Programmation SQL, Admin, Sécurité)</h6>
+              <div><i class="bi bi-person me-1"></i>Abdoul Aziz CISS</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+            <div class="pause text-center my-2">Pause</div>
+            <div class="seance autre">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-journal-bookmark"></i></div>
+                <span class="badge rounded-pill heure">15h – 19h</span>
+              </div>
+              <h6>TPE</h6>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jeudi -->
+        <div class="col-12 col-md-6 col-lg-4 col-xl-2">
+          <div class="jour h-100">
+            <div class="text-center mb-3">
+              <div class="date d-flex align-items-center justify-content-center mx-auto mb-1">19</div>
+              <div class="nom-jour text-uppercase">Jeudi</div>
+            </div>
+            <div class="seance autre">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-journal-bookmark"></i></div>
+                <span class="badge rounded-pill heure">08h – 12h</span>
+              </div>
+              <h6>TPE (séance en salle)</h6>
+            </div>
+            <div class="pause text-center my-2">Pause</div>
+            <div class="seance autre">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-journal-bookmark"></i></div>
+                <span class="badge rounded-pill heure">15h – 19h</span>
+              </div>
+              <h6>TPE (séance en salle)</h6>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vendredi -->
+        <div class="col-12 col-md-6 col-lg-4 col-xl-2">
+          <div class="jour h-100">
+            <div class="text-center mb-3">
+              <div class="date d-flex align-items-center justify-content-center mx-auto mb-1">20</div>
+              <div class="nom-jour text-uppercase">Vendredi</div>
+            </div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-soundwave"></i></div>
+                <span class="badge rounded-pill heure">08h – 12h</span>
+              </div>
+              <h6>Traitement du Signal</h6>
+              <div><i class="bi bi-person me-1"></i>Ndeye Fatou NGOM</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+            <div class="pause text-center my-2">Pause</div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-palette"></i></div>
+                <span class="badge rounded-pill heure">15h – 19h</span>
+              </div>
+              <h6>UX Design (+ intégration)</h6>
+              <div><i class="bi bi-person me-1"></i>Samba SIDIBE</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Samedi -->
+        <div class="col-12 col-md-6 col-lg-4 col-xl-2">
+          <div class="jour h-100">
+            <div class="text-center mb-3">
+              <div class="date d-flex align-items-center justify-content-center mx-auto mb-1">21</div>
+              <div class="nom-jour text-uppercase">Samedi</div>
+            </div>
+            <div class="seance cours">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="icone d-flex align-items-center justify-content-center"><i class="bi bi-person-workspace"></i></div>
+                <span class="badge rounded-pill heure">08h – 12h</span>
+              </div>
+              <h6>PPP 1</h6>
+              <div><i class="bi bi-person me-1"></i>Oumar NIANG</div>
+              <div><i class="bi bi-geo-alt me-1"></i>Salle B203</div>
+            </div>
+            <div class="pause text-center my-2">Pause</div>
+            <div class="seance libre d-flex align-items-center justify-content-center fw-bold">
+              Après-midi libre
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="row mt-4">
+      <div class="col-12 text-center">
+        <span class="total badge rounded-pill fs-6 fw-semibold px-4 py-2">11 séances · 44 h de cours sur la semaine</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

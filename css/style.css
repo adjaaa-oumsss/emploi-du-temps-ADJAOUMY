@@ -1,0 +1,160 @@
+:root {
+  --rose-clair: #fdf6f7;
+  --rose-pale: #f9e4e8;
+  --rose-doux: #f2c9d1;
+  --rose: #e39aab;
+  --rose-fonce: #b85c74;
+  --bordeaux: #7a3347;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  color: var(--bordeaux);
+  background: var(--rose-clair) url('../images/fond.jpg') center / cover fixed;
+  min-height: 100vh;
+}
+
+.bloc {
+  background: rgba(255, 255, 255, .8);
+  backdrop-filter: blur(10px);
+  border: 2px solid #fff;
+  border-radius: 2rem;
+  box-shadow: 0 10px 35px rgba(122, 51, 71, .1);
+}
+
+.titre {
+  font-family: 'Dancing Script', cursive;
+  font-size: 3.2rem;
+  color: var(--rose-fonce);
+}
+
+.ecole {
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .25em;
+  color: var(--rose);
+}
+
+.info {
+  background: var(--rose-pale);
+  border-radius: 50rem;
+  padding: .5rem 1rem;
+  font-size: .9rem;
+  white-space: nowrap;
+}
+
+.info span {
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  color: var(--rose-fonce);
+  text-transform: uppercase;
+  margin-right: .4rem;
+}
+
+.jour {
+  background: rgba(255, 255, 255, .5);
+  border-radius: 1.5rem;
+  padding: 1rem .75rem;
+}
+
+.date {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--rose-doux);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.nom-jour {
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .15em;
+  color: var(--rose-fonce);
+}
+
+.seance {
+  border-radius: 1.4rem;
+  padding: 1rem;
+  min-height: 150px;
+  font-size: .85rem;
+  transition: transform .2s;
+}
+
+@media (min-width: 1200px) {
+  .seance {
+    min-height: 255px;
+  }
+}
+
+.seance:hover {
+  transform: translateY(-3px);
+}
+
+.seance h6 {
+  font-weight: 800;
+  margin: .6rem 0 .5rem;
+}
+
+.seance .icone {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+.heure {
+  font-size: .7rem;
+  font-weight: 700;
+  background: rgba(255, 255, 255, .7);
+  color: var(--bordeaux);
+}
+
+.cours {
+  background: linear-gradient(150deg, var(--rose), var(--rose-fonce));
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(184, 92, 116, .25);
+}
+
+.cours .icone {
+  background: rgba(255, 255, 255, .25);
+}
+
+.autre {
+  background: #fff;
+  border: 2px dashed var(--rose-doux);
+}
+
+.autre .icone {
+  background: var(--rose-pale);
+  color: var(--rose-fonce);
+}
+
+.autre .heure {
+  background: var(--rose-pale);
+}
+
+.libre {
+  border: 2px dashed var(--rose-doux);
+  color: var(--rose);
+}
+
+.pause {
+  font-family: 'Dancing Script', cursive;
+  font-size: 1.4rem;
+  color: var(--rose);
+}
+
+.legende i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  margin-right: .35rem;
+}
+
+.total {
+  background: var(--rose-fonce);
+  color: #fff;
+}
